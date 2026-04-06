@@ -24,5 +24,3 @@ También se implementó antirrebote por software y manejo de interrupciones para
 ## Resultados
 Se obtuvo un sistema funcional capaz de alternar entre control manual y automático, con respuesta adecuada en tiempo real.
 
-## Evidencia
-(agrega aquí imágenes pegándolas)
